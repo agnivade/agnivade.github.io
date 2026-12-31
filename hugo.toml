@@ -1,0 +1,50 @@
+baseURL = "https://agniva.me/"
+title = "Agniva"
+languageCode = "en-us"
+theme = "mainroad"
+enableEmoji = true
+
+[services.disqus]
+  shortname = "agniva"
+
+# Jekyll allowed raw HTML in posts; keep that behaviour so nothing is dropped.
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+# Keep the RSS feed at /feed.xml, same path the Jekyll site used.
+[outputFormats]
+  [outputFormats.RSS]
+    baseName = "feed"
+
+[pagination]
+  pagerSize = 5
+
+[Author]
+  name = "Agniva De Sarker"
+  bio = "My journal on Software, Bugs, Tips & Tricks."
+
+[Params]
+  description = "My journal on Software, Bugs, Tips & Tricks."
+  mainSections = ["posts"]
+  dateformat = "2006-01-02"
+  opengraph = true
+  readmore = false
+  authorbox = false
+  pager = true
+  post_meta = ["date", "categories"]
+
+[Params.logo]
+  subtitle = "My journal on Software, Bugs, Tips & Tricks."
+
+[Params.sidebar]
+  home = "right"
+  list = "right"
+  single = "right"
+  widgets = ["search", "recent", "categories", "taglist", "social"]
+
+[Params.widgets.social]
+  github = "agnivade"
+  linkedin = "agniva-de-sarker-44032646"
+  email = "agniva.quicksilver@gmail.com"
