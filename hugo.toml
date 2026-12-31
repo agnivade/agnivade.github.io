@@ -1,7 +1,7 @@
 baseURL = "https://agniva.me/"
 title = "Agniva"
-languageCode = "en-us"
 theme = "mainroad"
+defaultContentLanguage = "en-us"
 enableEmoji = true
 
 [services.disqus]
